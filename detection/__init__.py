@@ -1,0 +1,1 @@
+"""detection package — Signal 1 (LLM) and Signal 2 (stylometric)."""
